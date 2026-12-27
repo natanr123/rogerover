@@ -1,0 +1,49 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "rogerover",
+  "version": "0.2.0",
+  "description": "Cross-session messaging for Claude Code, Codex CLI and Antigravity. Find a running agent by project, ask a question and get the reply here, locally or over SSH.",
+  "author": {
+    "name": "natanr123",
+    "url": "https://github.com/natanr123"
+  },
+  "homepage": "https://github.com/natanr123/rogerover",
+  "repository": "https://github.com/natanr123/rogerover",
+  "license": "MIT",
+  "keywords": [
+    "agent-to-agent",
+    "agent-communication",
+    "multi-agent",
+    "cross-session-messaging",
+    "claude-code",
+    "codex-cli",
+    "antigravity",
+    "ssh",
+    "agent-skills"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "RogerOver",
+        "shortDescription": "Message Claude Code, Codex and Antigravity locally or over SSH",
+        "longDescription": "Find live coding agents by project, host or working directory. Send a question from Claude Code to Codex or ask an enrolled Antigravity session for an update. Replies come back to the conversation where you asked. RogerOver uses each client’s native tools and connects computers over SSH without a relay server or shared message files.",
+        "developerName": "natanr123",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Find running sessions",
+          "Message another agent",
+          "Check SSH reply routes"
+        ],
+        "websiteURL": "https://github.com/natanr123/rogerover",
+        "defaultPrompt": [
+          "List my running coding agents and their working directories.",
+          "Ask the Codex session in my API project which test failed and have it reply here.",
+          "Check which of my SSH peers can send replies to this computer."
+        ],
+        "brandColor": "#087F70",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

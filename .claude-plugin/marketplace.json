@@ -1,12 +1,27 @@
 {
   "name": "rogerover",
-  "owner": { "name": "natanr123" },
-  "metadata": { "description": "RogerOver messaging for coding agents" },
+  "owner": {
+    "name": "natanr123",
+    "url": "https://github.com/natanr123"
+  },
+  "metadata": {
+    "description": "RogerOver gives Claude Code, Codex CLI and Antigravity a way to message each other."
+  },
   "plugins": [
     {
       "name": "rogerover",
       "source": "./",
-      "description": "Find and message running coding agents locally or over SSH."
+      "description": "Cross-session messaging for Claude Code, Codex CLI and Antigravity. Find a running agent by project, ask a question and get the reply here, locally or over SSH.",
+      "version": "0.2.0",
+      "category": "development",
+      "tags": [
+        "agent-to-agent",
+        "cross-session-messaging",
+        "claude-code",
+        "codex-cli",
+        "antigravity",
+        "ssh"
+      ]
     }
   ]
 }

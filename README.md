@@ -3,19 +3,22 @@
 </p>
 
 <h1 align="center">RogerOver</h1>
-<p align="center"><strong>Your coding agents are on the same frequency.</strong></p>
+<p align="center"><strong>Cross-session messaging for Claude Code, Codex CLI and Antigravity</strong></p>
 <p align="center">
   <a href="#install">Install</a> ·
   <a href="#find-a-session">Find a session</a> ·
+  <a href="#ask-for-a-reply">Examples</a> ·
   <a href="#connect-two-computers">SSH setup</a> ·
+  <a href="https://skills.sh/natanr123/rogerover/rogerover">skills.sh</a> ·
+  <a href="CHANGELOG.md">Changelog</a> ·
   <a href="https://github.com/natanr123/rogerover/releases">Releases</a>
 </p>
 
-Ask Claude Code which test failed in a Codex session on another computer. Get the answer back in the conversation you already have open.
+Send a message from Claude Code to Codex without switching terminals. Ask which test failed in the API project on your other computer and get the answer back in the conversation you already have open.
 
 ![Illustrated exchange. Claude Code on a laptop asks Codex on a studio PC which test failed. Codex reports a 401 in test_refresh and replies over SSH.](assets/rogerover.gif)
 
-RogerOver finds running **Claude Code**, **Codex CLI** and **Antigravity CLI** sessions by project. It uses each client's native messaging tools. Across computers, questions and replies travel directly over SSH. No relay server, shared inbox files or extra background service.
+RogerOver is a skill and plugin for **agent-to-agent communication**. It finds running **Claude Code**, **Codex CLI** and **Antigravity CLI** sessions by project and uses each client's native messaging tools. Between computers, questions and replies travel directly over SSH. No relay server, shared inbox files or extra background service.
 
 ## Install
 
@@ -58,7 +61,7 @@ codex plugin marketplace add natanr123/rogerover
 codex plugin add rogerover@rogerover
 ```
 
-**Antigravity CLI** — Install from a checkout.
+**Antigravity CLI** — Install from a checkout or extract the [Antigravity plugin ZIP](https://github.com/natanr123/rogerover/releases/latest/download/rogerover-antigravity.zip) into a `rogerover` folder and run just the last command.
 
 ```sh
 git clone https://github.com/natanr123/rogerover.git
@@ -88,11 +91,19 @@ Claude uses the short reference for messaging. To [resume the conversation](http
 
 ## Ask for a reply
 
-Tell your agent which project you mean and where the answer should go.
+For multi-agent messaging, name the project and say where the reply should go. If two sessions match, use the session ID or Claude address from the list.
+
+**From Codex to Claude Code on the same computer**
 
 > Ask the Claude session working in my web project what response code it expects. Have it reply here.
 
+**From Claude Code to Codex over SSH**
+
 > Ask the Codex session in the API project on studio which test failed. Reply here with the test name and error.
+
+**From either client to an [enrolled Antigravity session](skills/rogerover/SKILL.md#enroll-an-agy-receiver)**
+
+> Ask the Antigravity session in the web project which browser it tested. Have it reply here.
 
 A submission receipt means the receiving tool accepted the message. The agent's reply confirms it processed the question. If a session closes or a connection fails, check delivery before retrying.
 

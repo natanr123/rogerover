@@ -1,7 +1,10 @@
 ---
 name: rogerover
-description: List running local or remote Claude Code, Codex CLI, and Antigravity CLI (agy) sessions. Send messages and route replies locally or over SSH. Use for RogerOver setup, installs, reinstalls, SSH pairing, Claude delivery settings, and requests to find or contact another coding agent.
+description: Cross-session messaging for Claude Code, Codex CLI and Antigravity CLI (agy). List running local or remote AI agents by project. Send a message from Claude Code to Codex or ask another coding agent to reply in the current session. Use for agent-to-agent communication locally or over SSH, RogerOver setup, installs, reinstalls, SSH pairing and Claude delivery settings.
 license: MIT
+metadata:
+  version: "0.2.0"
+  repository: https://github.com/natanr123/rogerover
 ---
 
 # RogerOver
@@ -21,7 +24,7 @@ In Claude Code use `AskUserQuestion` when available. Otherwise present the choic
 
 On **enable**, apply the [automatic delivery setting](#automatic-claude-delivery). On **keep my current settings** or **install only**, continue with the existing preference. Declining the installation itself ends setup. Matching files let you skip the copy step after the choice. An explicit request just to enable delivery on an existing install runs the delivery step directly.
 
-For an agent-managed install, copy the entire `skills/rogerover/` directory, including `SKILL.md`, `agents/`, `scripts/`, and `references/`, from one repository revision to `rogerover/` under the current client's personal skills directory. Preserve local setup notes and configured SSH peers on updates. Install in additional clients when requested. If given only this Markdown file, obtain the complete bundle from the repository. [RogerOver skill directory](https://github.com/natanr123/rogerover/tree/main/skills/rogerover)
+For an agent-managed install, copy the entire `skills/rogerover/` directory, including `SKILL.md`, `agents/`, `assets/`, `scripts/` and `references/`, from one repository revision to `rogerover/` under the current client's personal skills directory. Preserve local setup notes and configured SSH peers on updates. Install in additional clients when requested. If given only this Markdown file, obtain the complete bundle from the repository. [RogerOver skill directory](https://github.com/natanr123/rogerover/tree/main/skills/rogerover)
 
 | Client | Personal skills directory |
 | --- | --- |

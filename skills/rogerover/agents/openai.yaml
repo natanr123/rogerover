@@ -1,5 +1,7 @@
 interface:
   display_name: "RogerOver"
-  short_description: "Message running coding agents locally or over SSH"
+  short_description: "Message Claude Code, Codex and Antigravity locally or over SSH"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
   brand_color: "#087F70"
   default_prompt: "Use $rogerover to list my running coding agents and their working directories."

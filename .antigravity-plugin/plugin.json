@@ -1,6 +1,31 @@
 {
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "rogerover",
-  "version": "0.1.0",
+  "version": "0.2.0",
+  "description": "Cross-session messaging for Claude Code, Codex CLI and Antigravity. Find a running agent by project, ask a question and get the reply here, locally or over SSH.",
+  "author": {
+    "name": "natanr123",
+    "url": "https://github.com/natanr123"
+  },
+  "homepage": "https://github.com/natanr123/rogerover",
+  "repository": "https://github.com/natanr123/rogerover",
+  "license": "MIT",
+  "keywords": [
+    "agent-to-agent",
+    "agent-communication",
+    "multi-agent",
+    "cross-session-messaging",
+    "claude-code",
+    "codex-cli",
+    "antigravity",
+    "ssh",
+    "agent-skills"
+  ],
+  "displayName": "RogerOver",
   "logo": "assets/icon.png",
-  "description": "Find and message running Claude Code, Codex CLI and Antigravity sessions locally or over SSH."
+  "suggestedPrompts": [
+    "List my running coding agents and their working directories.",
+    "Ask the Codex session in my API project which test failed and have it reply here.",
+    "Check which of my SSH peers can send replies to this computer."
+  ]
 }
