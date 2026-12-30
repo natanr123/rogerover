@@ -125,6 +125,12 @@ RogerOver checks the return route to the originating session before submitting a
 
 **Claude delivery** — Enabling automatic delivery applies to all peer senders for that Claude profile and can release messages already waiting. You can change it in [Claude's messaging settings](https://code.claude.com/docs/en/cross-session-messaging#control-inbound-messages). Normal client history and permission settings still apply.
 
+For a Python-only Codex setup from a checkout, activate a private virtual environment and run `python -m pip install --require-hashes -r requirements-lock.txt` from the repository root. The [lockfile](requirements-lock.txt) pins the discovery script's dependencies for Python 3.9 and newer. The `uv` setup works without this step.
+
+## Security
+
+Use [GitHub's private reporting form](https://github.com/natanr123/rogerover/security/advisories/new) for vulnerabilities. See the [security policy](SECURITY.md) for what to include.
+
 ## License
 
 [MIT](LICENSE)
